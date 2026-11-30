@@ -33,6 +33,7 @@ Run these targets with `zmake`:
 - `zmake wiki` runs `okfw validate --all` and `okfw validate --okf`.
 - `zmake docs-style` runs `scripts/ste-check.py`.
 - `zmake docs-lexiscope` scans `CLAUDE.md`, `PLAN.md` and `.okfw` with lexiscope and `vocabulary.cue`. Each finding fails it. When lexiscope is not on the PATH, it passes with a message. `lexis` is a short alias of `lexiscope`.
+- `zmake leaks` runs `whac scan .` and `whac scan --git .`, with the reviewed false positives in `.whac/allowlist.cue` ([ADR-0020](.okfw/decisions/adr-0020-whac-scans-the-work-tree-and-the-git-history-for-secret-leaks--01a22e263449.md)). `zmake check` runs it too.
 - `zmake check` runs all of the gates above. It is the default goal.
 
 ## Mandatory Execution Rules
