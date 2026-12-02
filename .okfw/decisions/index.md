@@ -24,4 +24,5 @@
 * [ADR-0018: lexis checks the documentation with a repository vocabulary](adr-0018-lexis-checks-the-documentation-with-a-repository-vocabulary--01a1f525ba3d.md) - zmake docs-lexis scans CLAUDE.md, PLAN.md and the wiki with lexis and vocabulary.cue, fails on each finding, and runs only when lexis is on the PATH.
 * [ADR-0019: The C# grammar](adr-0019-the-c-sharp-grammar--01a1fec3f712.md) - ztree vendors tree-sitter-c-sharp v0.24.0 as its seventh grammar, with ZTREE_LANG_CSHARP and C ABI version 7, so semscope and lexiscope can read C# files.
 * [ADR-0020: whac scans the work tree and the git history for secret leaks](adr-0020-whac-scans-the-work-tree-and-the-git-history-for-secret-leaks--01a22e263449.md) - zmake leaks runs whac on the work tree and on each commit, and .whac/allowlist.cue holds one reviewed fingerprint for each false positive.
+* [ADR-0021: ztree uses the Apache License 2.0](adr-0021-ztree-uses-the-apache-license-2-0--01a234e4c9c8.md) - The code of ztree gets the Apache License 2.0 in LICENSE, and the vendored grammars and runtime in third_party keep their MIT licenses.
 
